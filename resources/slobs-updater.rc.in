@@ -41,7 +41,9 @@ BEGIN
         BLOCK "040904b0"
         BEGIN
             VALUE "FileDescription", "Streamlabs Desktop Updater"
+            VALUE "FileVersion", "@RELEASE_VERSION@"
             VALUE "ProductName", "Streamlabs Desktop Updater"
+            VALUE "ProductVersion", "@RELEASE_VERSION@"
             VALUE "CompanyName", "General Workings, Inc."
             VALUE "LegalCopyright", "General Workings, Inc."
         END
